@@ -1,0 +1,15 @@
+{
+  "short_name": "Manada",
+  "name": "Clínica Veterinaria Manada",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1F3A34",
+  "background_color": "#EEF2EA"
+}
